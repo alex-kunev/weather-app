@@ -1,23 +1,17 @@
-# 🌍 Weather App - JavaScript Web Application
+# Weather App - JavaScript Web Application
 
-A modern, responsive weather application built with vanilla JavaScript, HTML, and CSS. This is the JavaScript web version of the Python weather app.
+A modern, responsive weather application built with vanilla JavaScript, HTML, and CSS.
 
 ## Features
 
-- 🌤️ Real-time weather data from OpenWeatherMap API
-- 🎨 Beautiful, responsive design with smooth animations
-- 📱 Mobile-friendly interface
-- ⚡ Fast and lightweight (no frameworks required)
-- 🔍 Live weather search for any city worldwide
-- 💫 Loading indicators and error handling
-- 🌡️ Temperature, humidity, wind speed, and weather description
+- Real-time weather data from OpenWeatherMap API
+- Beautiful, responsive design with smooth animations
+- Fast and lightweight (no frameworks required)
+- Live weather search for any city worldwide
+- Loading indicators and error handling
+- Temperature, humidity, wind speed, and weather description
 
 ## Getting Started
-
-### Prerequisites
-
-- A modern web browser (Chrome, Firefox, Safari, Edge)
-- Internet connection for API calls
 
 ### Installation
 
